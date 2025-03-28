@@ -1,11 +1,10 @@
 There are currently **3** custom Music Disc
 
-| Item | In-game name | Composer | Track preview | Disc length |
-| ---- | ------------ | -------- | ------------- | ----------- |
-|![music_disc_spelunk](https://github.com/user-attachments/assets/1746ac60-dd21-4f34-93d9-75528bc4b7d0)|Spelunk|vladward|<audio controls src="https://github.com/Lunaside-Games/a-little-bit-of-music/blob/master/src/main/resources/assets/albom/sounds/spelunk.ogg?raw=true"></audio>
-  <a href="https://github.com/Lunaside-Games/a-little-bit-of-music/blob/master/src/main/resources/assets/albom/sounds/spelunk.ogg"> Download audio </a>|3:38|
-|      |              |          |               |             |
-|      |              |          |               |             |
+| ![music_disc_spelunk](https://github.com/user-attachments/assets/1746ac60-dd21-4f34-93d9-75528bc4b7d0) | Spelunk | vladward | <audio controls><br>  <source src="https://github.com/Lunaside-Games/a-little-bit-of-music/blob/master/src/main/resources/assets/albom/sounds/spelunk.ogg?raw=true" type="audio/ogg"><br>  <source src="https://github.com/Lunaside-Games/a-little-bit-of-music/blob/master/src/main/resources/assets/albom/sounds/spelunk.mp3?raw=true" type="audio/mpeg"><br>Your browser does not support the audio element.<br></audio> | 3:38 |
+|--------------------------------------------------------------------------------------------------------|---------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
+|                                                                                                        |         |          |                                                                                                                                                                                                                                                                                                                                                                                                                             |      |
+|                                                                                                        |         |          |                                                                                                                                                                                                                                                                                                                                                                                                                             |      |
+
 
 
 
